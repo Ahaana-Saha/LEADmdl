@@ -1,0 +1,23 @@
+LEADmdl Fe metal-site parameters (GFN2 Seminario, bonded model)
+MASS
+FE 55.845
+
+BOND
+FE-n2   28.0    2.00
+FE-oh  127.0    1.82
+
+ANGLE
+n2-FE-n2  40.0   90.0
+n2-FE-oh  40.0   94.0
+FE-n2-c2 111.0  127.0
+FE-oh-ho  25.0  116.6
+c1-c2-n2  95.5  126.4
+
+DIHE
+X -FE-n2-X    1    0.000         0.000           2.000
+X -FE-oh-X    1    0.000         0.000           2.000
+
+IMPROPER
+
+NONBON
+FE          1.300   0.060
